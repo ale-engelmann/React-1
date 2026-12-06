@@ -3,6 +3,8 @@ import componentsImg from "./assets/components.png";
 import configImg from "./assets/config.png";
 import jsx_ui from "./assets/jsx-ui.png";
 
+import { CORE_CONCEPTS } from "./data.js";
+
 const reactDescriptions = ["Fundamental", "Crucial", "Core"];
 function genRandomInt(max) {
   return Math.floor(Math.random() * (max + 1));
@@ -41,20 +43,26 @@ function App() {
           <h2>Core concepts</h2>
           <ul>
             <CoreConcept
-              title="Components 1"
-              description="The core UI building block hardcode 3"
-              img={componentsImg}
+              title={CORE_CONCEPTS[0].title}
+              description={CORE_CONCEPTS[0].description}
+              img={CORE_CONCEPTS[0].image}
             />
             <CoreConcept
-              title="Components 2"
-              description="The core UI building block hardcode 2"
-              img={configImg}
+              title={CORE_CONCEPTS[1].title}
+              description={CORE_CONCEPTS[1].description}
+              img={CORE_CONCEPTS[1].image}
             />
             <CoreConcept
-              title="Components 3"
-              description="The core UI building block hardcode 4"
-              img={jsx_ui}
+              title={CORE_CONCEPTS[2].title}
+              description={CORE_CONCEPTS[2].description}
+              img={CORE_CONCEPTS[2].image}
             />
+            <CoreConcept
+              title={CORE_CONCEPTS[3].title}
+              description={CORE_CONCEPTS[3].description}
+              img={CORE_CONCEPTS[3].image}
+            />
+      
           </ul>
         </section>
       </main>
